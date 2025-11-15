@@ -1,0 +1,2777 @@
+
+
+*******************************************************************************
+Fri Oct 27 17:16:03 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   A             sg           
+   0 2.3760081247e+01   0.00e+00  6.00e-01    1.000000e+00   1.000000e+00
+  11 1.2738941123e+00  -3.95e-01  6.00e-12    9.248861e-01   4.523292e+00
+
+After 11 iterations the fit converged.
+final sum of squares of residuals : 1.27389
+rel. change during last iteration : -3.94767e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.114013
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0129989
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.924886         +/- 0.04462      (4.825%)
+sg              = 4.52329          +/- 0.2522       (5.576%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:17:32 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  11 1.2738941123e+00  -3.95e-01  6.00e-12    9.248861e-01   4.523292e+00
+
+After 11 iterations the fit converged.
+final sum of squares of residuals : 1.27389
+rel. change during last iteration : -3.94767e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.114013
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0129989
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.924886         +/- 0.04462      (4.825%)
+sg              = 4.52329          +/- 0.2522       (5.576%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:18:56 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  11 1.2738941123e+00  -3.95e-01  6.00e-12    9.248861e-01   4.523292e+00
+
+After 11 iterations the fit converged.
+final sum of squares of residuals : 1.27389
+rel. change during last iteration : -3.94767e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.114013
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0129989
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.924886         +/- 0.04462      (4.825%)
+sg              = 4.52329          +/- 0.2522       (5.576%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:18:59 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  12 4.1157682692e+00  -3.06e-01  6.00e-13    9.554059e-01   4.414567e+00
+
+After 12 iterations the fit converged.
+final sum of squares of residuals : 4.11577
+rel. change during last iteration : -3.05607e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.204933
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0419976
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.955406         +/- 0.07924      (8.294%)
+sg              = 4.41457          +/- 0.4231       (9.584%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:19:39 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  25 2.3337087759e+01  -5.21e-01  6.00e-21    1.036612e+00   4.055531e+00
+
+After 25 iterations the fit converged.
+final sum of squares of residuals : 23.3371
+rel. change during last iteration : -5.21296e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.487989
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.238134
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 1.03661          +/- 0.1809       (17.45%)
+sg              = 4.05553          +/- 0.8176       (20.16%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:30:18 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 99
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+
+Current data point
+=========================
+#               = 1 out of 99
+x               = nan            
+z               = -14.8523       
+
+Current set of parameters
+=========================
+A               = nan            
+sg              = nan            
+
+BREAK: Function evaluation yields NaN ("not a number")
+
+*******************************************************************************
+Fri Oct 27 17:30:49 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  25 2.3337087759e+01  -5.21e-01  6.00e-21    1.036612e+00   4.055531e+00
+
+After 25 iterations the fit converged.
+final sum of squares of residuals : 23.3371
+rel. change during last iteration : -5.21296e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.487989
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.238134
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 1.03661          +/- 0.1809       (17.45%)
+sg              = 4.05553          +/- 0.8176       (20.16%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:37:27 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  11 1.2738941123e+00  -3.95e-01  6.00e-12    9.248861e-01   4.523292e+00
+
+After 11 iterations the fit converged.
+final sum of squares of residuals : 1.27389
+rel. change during last iteration : -3.94767e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.114013
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0129989
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.924886         +/- 0.04462      (4.825%)
+sg              = 4.52329          +/- 0.2522       (5.576%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:37:31 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  25 2.3337087759e+01  -5.21e-01  6.00e-21    1.036612e+00   4.055531e+00
+
+After 25 iterations the fit converged.
+final sum of squares of residuals : 23.3371
+rel. change during last iteration : -5.21296e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.487989
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.238134
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 1.03661          +/- 0.1809       (17.45%)
+sg              = 4.05553          +/- 0.8176       (20.16%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:37:47 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  25 2.3337087759e+01  -5.21e-01  6.00e-21    1.036612e+00   4.055531e+00
+
+After 25 iterations the fit converged.
+final sum of squares of residuals : 23.3371
+rel. change during last iteration : -5.21296e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.487989
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.238134
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 1.03661          +/- 0.1809       (17.45%)
+sg              = 4.05553          +/- 0.8176       (20.16%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:37:51 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  11 1.2738941123e+00  -3.95e-01  6.00e-12    9.248861e-01   4.523292e+00
+
+After 11 iterations the fit converged.
+final sum of squares of residuals : 1.27389
+rel. change during last iteration : -3.94767e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.114013
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0129989
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.924886         +/- 0.04462      (4.825%)
+sg              = 4.52329          +/- 0.2522       (5.576%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:38:14 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.9569443881e+02  -1.16e-01  6.00e-04    8.795730e-01   1.124990e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 195.694
+rel. change during last iteration : -1.15719e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.41311
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.99688
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.879573         +/- 0.2789       (31.71%)
+sg              = 1.12499          +/- 0.4275       (38%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.589  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:38:31 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 8.8542261631e+01  -2.13e-01  6.00e-04    7.355202e-01   1.241974e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 88.5423
+rel. change during last iteration : -2.12802e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.950522
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.903492
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.73552          +/- 0.1959       (26.64%)
+sg              = 1.24197          +/- 0.3881       (31.25%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.583  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:38:46 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.2627695471e+02  -1.59e-01  6.00e-04    7.901814e-01   1.180891e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 126.277
+rel. change during last iteration : -1.59137e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.13514
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.28854
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.790181         +/- 0.2288       (28.95%)
+sg              = 1.18089          +/- 0.4048       (34.28%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.586  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:39:06 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.9569443881e+02  -1.16e-01  6.00e-04    8.795730e-01   1.124990e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 195.694
+rel. change during last iteration : -1.15719e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.41311
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.99688
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.879573         +/- 0.2789       (31.71%)
+sg              = 1.12499          +/- 0.4275       (38%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.589  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:39:12 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.2627695471e+02  -1.59e-01  6.00e-04    7.901814e-01   1.180891e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 126.277
+rel. change during last iteration : -1.59137e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.13514
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.28854
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.790181         +/- 0.2288       (28.95%)
+sg              = 1.18089          +/- 0.4048       (34.28%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.586  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:39:21 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 8.8542261631e+01  -2.13e-01  6.00e-04    7.355202e-01   1.241974e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 88.5423
+rel. change during last iteration : -2.12802e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.950522
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.903492
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.73552          +/- 0.1959       (26.64%)
+sg              = 1.24197          +/- 0.3881       (31.25%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.583  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 17:39:25 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  25 2.3337087759e+01  -5.21e-01  6.00e-21    1.036612e+00   4.055531e+00
+
+After 25 iterations the fit converged.
+final sum of squares of residuals : 23.3371
+rel. change during last iteration : -5.21296e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.487989
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.238134
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 1.03661          +/- 0.1809       (17.45%)
+sg              = 4.05553          +/- 0.8176       (20.16%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:13:23 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 2.8850862579e+01  -1.91e-07  1.00e-03    2.495432e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 28.8509
+rel. change during last iteration : -1.91311e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.539836
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.291423
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.249543         +/- 0.05398      (21.63%)
+
+
+*******************************************************************************
+Fri Oct 27 18:13:23 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  25 2.3337087759e+01  -5.21e-01  6.00e-21    1.036612e+00   4.055531e+00
+
+After 25 iterations the fit converged.
+final sum of squares of residuals : 23.3371
+rel. change during last iteration : -5.21296e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.487989
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.238134
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 1.03661          +/- 0.1809       (17.45%)
+sg              = 4.05553          +/- 0.8176       (20.16%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:13:28 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 6.8448413506e+00  -9.92e-07  1.00e-03    1.675983e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 6.84484
+rel. change during last iteration : -9.92149e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.262945
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0691398
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.167598         +/- 0.02629      (15.69%)
+
+
+*******************************************************************************
+Fri Oct 27 18:13:28 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  11 1.2738941123e+00  -3.95e-01  6.00e-12    9.248861e-01   4.523292e+00
+
+After 11 iterations the fit converged.
+final sum of squares of residuals : 1.27389
+rel. change during last iteration : -3.94767e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.114013
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0129989
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.924886         +/- 0.04462      (4.825%)
+sg              = 4.52329          +/- 0.2522       (5.576%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:14:48 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 6.8448413506e+00  -9.92e-07  1.00e-03    1.675983e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 6.84484
+rel. change during last iteration : -9.92149e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.262945
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0691398
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.167598         +/- 0.02629      (15.69%)
+
+
+*******************************************************************************
+Fri Oct 27 18:14:48 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  11 1.2738941123e+00  -3.95e-01  6.00e-12    9.248861e-01   4.523292e+00
+
+After 11 iterations the fit converged.
+final sum of squares of residuals : 1.27389
+rel. change during last iteration : -3.94767e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.114013
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0129989
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.924886         +/- 0.04462      (4.825%)
+sg              = 4.52329          +/- 0.2522       (5.576%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:14:51 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 9.7404589019e+00  -6.63e-07  1.00e-03    1.880846e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 9.74046
+rel. change during last iteration : -6.63312e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.313669
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0983885
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.188085         +/- 0.03137      (16.68%)
+
+
+*******************************************************************************
+Fri Oct 27 18:14:51 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  12 4.1157682692e+00  -3.06e-01  6.00e-13    9.554059e-01   4.414567e+00
+
+After 12 iterations the fit converged.
+final sum of squares of residuals : 4.11577
+rel. change during last iteration : -3.05607e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.204933
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0419976
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.955406         +/- 0.07924      (8.294%)
+sg              = 4.41457          +/- 0.4231       (9.584%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:14:54 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.4373332090e+01  -4.27e-07  1.00e-03    2.085707e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 14.3733
+rel. change during last iteration : -4.27117e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.381032
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.145185
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.208571         +/- 0.0381       (18.27%)
+
+
+*******************************************************************************
+Fri Oct 27 18:14:54 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  13 8.7407531252e+00  -6.05e-01  6.00e-14    9.839681e-01   4.297624e+00
+
+After 13 iterations the fit converged.
+final sum of squares of residuals : 8.74075
+rel. change during last iteration : -6.05131e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.298649
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0891914
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.983968         +/- 0.1139       (11.58%)
+sg              = 4.29762          +/- 0.5751       (13.38%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:14:58 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 2.0547404626e+02  -1.42e-08  1.00e-03    4.544054e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 205.474
+rel. change during last iteration : -1.42057e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.44066
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2.0755
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.454405         +/- 0.1441       (31.7%)
+
+
+*******************************************************************************
+Fri Oct 27 18:14:58 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.9569443881e+02  -1.16e-01  6.00e-04    8.795730e-01   1.124990e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 195.694
+rel. change during last iteration : -1.15719e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.41311
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.99688
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.879573         +/- 0.2789       (31.71%)
+sg              = 1.12499          +/- 0.4275       (38%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.589  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:16:10 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.4373332090e+01  -4.27e-07  1.00e-03    2.085707e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 14.3733
+rel. change during last iteration : -4.27117e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.381032
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.145185
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.208571         +/- 0.0381       (18.27%)
+
+
+*******************************************************************************
+Fri Oct 27 18:16:10 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  13 8.7407531252e+00  -6.05e-01  6.00e-14    9.839681e-01   4.297624e+00
+
+After 13 iterations the fit converged.
+final sum of squares of residuals : 8.74075
+rel. change during last iteration : -6.05131e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.298649
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0891914
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.983968         +/- 0.1139       (11.58%)
+sg              = 4.29762          +/- 0.5751       (13.38%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:18:57 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 9.7404589019e+00  -6.63e-07  1.00e-03    1.880846e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 9.74046
+rel. change during last iteration : -6.63312e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.313669
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0983885
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.188085         +/- 0.03137      (16.68%)
+
+
+*******************************************************************************
+Fri Oct 27 18:18:57 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  12 4.1157682692e+00  -3.06e-01  6.00e-13    9.554059e-01   4.414567e+00
+
+After 12 iterations the fit converged.
+final sum of squares of residuals : 4.11577
+rel. change during last iteration : -3.05607e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.204933
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0419976
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.955406         +/- 0.07924      (8.294%)
+sg              = 4.41457          +/- 0.4231       (9.584%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:00 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.4373332090e+01  -4.27e-07  1.00e-03    2.085707e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 14.3733
+rel. change during last iteration : -4.27117e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.381032
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.145185
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.208571         +/- 0.0381       (18.27%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:00 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  13 8.7407531252e+00  -6.05e-01  6.00e-14    9.839681e-01   4.297624e+00
+
+After 13 iterations the fit converged.
+final sum of squares of residuals : 8.74075
+rel. change during last iteration : -6.05131e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.298649
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0891914
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.983968         +/- 0.1139       (11.58%)
+sg              = 4.29762          +/- 0.5751       (13.38%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:03 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 2.0743467235e+01  -2.81e-07  1.00e-03    2.290570e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 20.7435
+rel. change during last iteration : -2.8083e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.457744
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.20953
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.229057         +/- 0.04577      (19.98%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:03 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  16 1.5148117548e+01  -3.88e-01  6.00e-17    1.011488e+00   4.181441e+00
+
+After 16 iterations the fit converged.
+final sum of squares of residuals : 15.1481
+rel. change during last iteration : -3.88426e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.393157
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.154573
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 1.01149          +/- 0.148        (14.63%)
+sg              = 4.18144          +/- 0.7068       (16.9%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:05 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 2.8850862579e+01  -1.91e-07  1.00e-03    2.495432e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 28.8509
+rel. change during last iteration : -1.91311e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.539836
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.291423
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.249543         +/- 0.05398      (21.63%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:05 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  25 2.3337087759e+01  -5.21e-01  6.00e-21    1.036612e+00   4.055531e+00
+
+After 25 iterations the fit converged.
+final sum of squares of residuals : 23.3371
+rel. change during last iteration : -5.21296e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.487989
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.238134
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 1.03661          +/- 0.1809       (17.45%)
+sg              = 4.05553          +/- 0.8176       (20.16%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:08 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 3.8695516356e+01  -1.35e-07  1.00e-03    2.700294e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 38.6955
+rel. change during last iteration : -1.34964e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.625191
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.390864
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.270029         +/- 0.06252      (23.15%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:08 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   6 3.3476189637e+01  -5.97e-01  6.00e-07    6.630895e-01   1.557294e+00
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 33.4762
+rel. change during last iteration : -5.97347e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.58446
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.341594
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.66309          +/- 0.1343       (20.25%)
+sg              = 1.55729          +/- 0.3647       (23.42%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:10 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 5.0277422366e+01  -9.81e-08  1.00e-03    2.905157e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 50.2774
+rel. change during last iteration : -9.81215e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.712638
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.507853
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.290516         +/- 0.07126      (24.53%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:10 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   4 4.4711017716e+01  -6.98e-01  6.00e-05    6.699241e-01   1.419784e+00
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 44.711
+rel. change during last iteration : -6.98299e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.675452
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.456235
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.669924         +/- 0.1483       (22.13%)
+sg              = 1.41978          +/- 0.3643       (25.66%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.579  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:12 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 6.3596591450e+01  -7.31e-08  1.00e-03    3.110018e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 63.5966
+rel. change during last iteration : -7.31474e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.801492
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.64239
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.311002         +/- 0.08015      (25.77%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:12 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   4 5.7624973324e+01  -1.05e-02  6.00e-05    6.881417e-01   1.341105e+00
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 57.625
+rel. change during last iteration : -1.05106e-07
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.766818
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.58801
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.688142         +/- 0.1638       (23.8%)
+sg              = 1.3411           +/- 0.3713       (27.69%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.580  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:14 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 7.8653030250e+01  -5.57e-08  1.00e-03    3.314880e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 78.653
+rel. change during last iteration : -5.5703e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.891333
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.794475
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.331488         +/- 0.08913      (26.89%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:14 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 7.2233147726e+01  -1.04e-02  6.00e-04    7.105830e-01   1.284890e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 72.2331
+rel. change during last iteration : -1.03687e-07
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.85853
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.737073
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.710583         +/- 0.1797       (25.29%)
+sg              = 1.28489          +/- 0.3796       (29.54%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.582  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:18 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 9.5446706645e+01  -4.31e-08  1.00e-03    3.519743e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 95.4467
+rel. change during last iteration : -4.31328e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.98189
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.964108
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.351974         +/- 0.09819      (27.9%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:18 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 8.8542261631e+01  -2.13e-01  6.00e-04    7.355202e-01   1.241974e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 88.5423
+rel. change during last iteration : -2.12802e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.950522
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.903492
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.73552          +/- 0.1959       (26.64%)
+sg              = 1.24197          +/- 0.3881       (31.25%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.583  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:20 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.1397765756e+02  -3.39e-08  1.00e-03    3.724605e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 113.978
+rel. change during last iteration : -3.38758e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.07298
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.15129
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.372461         +/- 0.1073       (28.81%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:20 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.0655610731e+02  -2.84e-01  6.00e-04    7.621775e-01   1.208069e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 106.556
+rel. change during last iteration : -2.83561e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.04274
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.08731
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.762178         +/- 0.2123       (27.85%)
+sg              = 1.20807          +/- 0.3966       (32.83%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.584  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:21 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.3424587700e+02  -2.69e-08  1.00e-03    3.929467e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 134.246
+rel. change during last iteration : -2.68877e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.16448
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.35602
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.392947         +/- 0.1164       (29.63%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:21 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.2627695471e+02  -1.59e-01  6.00e-04    7.901814e-01   1.180891e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 126.277
+rel. change during last iteration : -1.59137e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.13514
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.28854
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.790181         +/- 0.2288       (28.95%)
+sg              = 1.18089          +/- 0.4048       (34.28%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.586  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:23 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.5625133215e+02  -2.16e-08  1.00e-03    4.134330e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 156.251
+rel. change during last iteration : -2.1573e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.2563
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.5783
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.413433         +/- 0.1256       (30.39%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:23 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.4770628621e+02  -2.90e-02  6.00e-04    8.192321e-01   1.158757e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 147.706
+rel. change during last iteration : -2.8979e-07
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.22768
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.50721
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.819232         +/- 0.2454       (29.95%)
+sg              = 1.15876          +/- 0.4127       (35.62%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.587  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:26 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.7999407011e+02  -1.74e-08  1.00e-03    4.339191e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 179.994
+rel. change during last iteration : -1.74483e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.34838
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.81812
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.433919         +/- 0.1348       (31.07%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:26 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.7084520086e+02  -7.42e-03  6.00e-04    8.490919e-01   1.140429e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 170.845
+rel. change during last iteration : -7.41559e-08
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32035
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.74332
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.849092         +/- 0.2621       (30.87%)
+sg              = 1.14043          +/- 0.4203       (36.86%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.588  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:19:28 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 2.0547404626e+02  -1.42e-08  1.00e-03    4.544054e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 205.474
+rel. change during last iteration : -1.42057e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.44066
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2.0755
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.454405         +/- 0.1441       (31.7%)
+
+
+*******************************************************************************
+Fri Oct 27 18:19:28 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.9569443881e+02  -1.16e-01  6.00e-04    8.795730e-01   1.124990e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 195.694
+rel. change during last iteration : -1.15719e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.41311
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.99688
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.879573         +/- 0.2789       (31.71%)
+sg              = 1.12499          +/- 0.4275       (38%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.589  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:21:56 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 9.7404589019e+00  -6.63e-07  1.00e-03    1.880846e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 9.74046
+rel. change during last iteration : -6.63312e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.313669
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0983885
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.188085         +/- 0.03137      (16.68%)
+
+
+*******************************************************************************
+Fri Oct 27 18:21:56 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  12 4.1157682692e+00  -3.06e-01  6.00e-13    9.554059e-01   4.414567e+00
+
+After 12 iterations the fit converged.
+final sum of squares of residuals : 4.11577
+rel. change during last iteration : -3.05607e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.204933
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0419976
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.955406         +/- 0.07924      (8.294%)
+sg              = 4.41457          +/- 0.4231       (9.584%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:01 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.4373332090e+01  -4.27e-07  1.00e-03    2.085707e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 14.3733
+rel. change during last iteration : -4.27117e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.381032
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.145185
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.208571         +/- 0.0381       (18.27%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:01 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  13 8.7407531252e+00  -6.05e-01  6.00e-14    9.839681e-01   4.297624e+00
+
+After 13 iterations the fit converged.
+final sum of squares of residuals : 8.74075
+rel. change during last iteration : -6.05131e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.298649
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.0891914
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.983968         +/- 0.1139       (11.58%)
+sg              = 4.29762          +/- 0.5751       (13.38%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:03 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 2.0743467235e+01  -2.81e-07  1.00e-03    2.290570e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 20.7435
+rel. change during last iteration : -2.8083e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.457744
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.20953
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.229057         +/- 0.04577      (19.98%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:03 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  16 1.5148117548e+01  -3.88e-01  6.00e-17    1.011488e+00   4.181441e+00
+
+After 16 iterations the fit converged.
+final sum of squares of residuals : 15.1481
+rel. change during last iteration : -3.88426e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.393157
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.154573
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 1.01149          +/- 0.148        (14.63%)
+sg              = 4.18144          +/- 0.7068       (16.9%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:05 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 2.8850862579e+01  -1.91e-07  1.00e-03    2.495432e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 28.8509
+rel. change during last iteration : -1.91311e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.539836
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.291423
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.249543         +/- 0.05398      (21.63%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:05 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+  25 2.3337087759e+01  -5.21e-01  6.00e-21    1.036612e+00   4.055531e+00
+
+After 25 iterations the fit converged.
+final sum of squares of residuals : 23.3371
+rel. change during last iteration : -5.21296e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.487989
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.238134
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 1.03661          +/- 0.1809       (17.45%)
+sg              = 4.05553          +/- 0.8176       (20.16%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:08 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 3.8695516356e+01  -1.35e-07  1.00e-03    2.700294e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 38.6955
+rel. change during last iteration : -1.34964e-12
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.625191
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.390864
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.270029         +/- 0.06252      (23.15%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:08 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   6 3.3476189637e+01  -5.97e-01  6.00e-07    6.630895e-01   1.557294e+00
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 33.4762
+rel. change during last iteration : -5.97347e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.58446
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.341594
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.66309          +/- 0.1343       (20.25%)
+sg              = 1.55729          +/- 0.3647       (23.42%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.578  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:10 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 5.0277422366e+01  -9.81e-08  1.00e-03    2.905157e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 50.2774
+rel. change during last iteration : -9.81215e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.712638
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.507853
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.290516         +/- 0.07126      (24.53%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:10 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   4 4.4711017716e+01  -6.98e-01  6.00e-05    6.699241e-01   1.419784e+00
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 44.711
+rel. change during last iteration : -6.98299e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.675452
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.456235
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.669924         +/- 0.1483       (22.13%)
+sg              = 1.41978          +/- 0.3643       (25.66%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.579  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:12 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 6.3596591450e+01  -7.31e-08  1.00e-03    3.110018e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 63.5966
+rel. change during last iteration : -7.31474e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.801492
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.64239
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.311002         +/- 0.08015      (25.77%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:12 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   4 5.7624973324e+01  -1.05e-02  6.00e-05    6.881417e-01   1.341105e+00
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 57.625
+rel. change during last iteration : -1.05106e-07
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.766818
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.58801
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.688142         +/- 0.1638       (23.8%)
+sg              = 1.3411           +/- 0.3713       (27.69%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.580  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:14 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 7.8653030250e+01  -5.57e-08  1.00e-03    3.314880e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 78.653
+rel. change during last iteration : -5.5703e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.891333
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.794475
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.331488         +/- 0.08913      (26.89%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:14 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 7.2233147726e+01  -1.04e-02  6.00e-04    7.105830e-01   1.284890e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 72.2331
+rel. change during last iteration : -1.03687e-07
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.85853
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.737073
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.710583         +/- 0.1797       (25.29%)
+sg              = 1.28489          +/- 0.3796       (29.54%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.582  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:17 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 9.5446706645e+01  -4.31e-08  1.00e-03    3.519743e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 95.4467
+rel. change during last iteration : -4.31328e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.98189
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.964108
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.351974         +/- 0.09819      (27.9%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:17 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 8.8542261631e+01  -2.13e-01  6.00e-04    7.355202e-01   1.241974e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 88.5423
+rel. change during last iteration : -2.12802e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.950522
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.903492
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.73552          +/- 0.1959       (26.64%)
+sg              = 1.24197          +/- 0.3881       (31.25%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.583  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:19 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.1397765756e+02  -3.39e-08  1.00e-03    3.724605e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 113.978
+rel. change during last iteration : -3.38758e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.07298
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.15129
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.372461         +/- 0.1073       (28.81%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:19 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.0655610731e+02  -2.84e-01  6.00e-04    7.621775e-01   1.208069e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 106.556
+rel. change during last iteration : -2.83561e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.04274
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.08731
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.762178         +/- 0.2123       (27.85%)
+sg              = 1.20807          +/- 0.3966       (32.83%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.584  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:20 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.3424587700e+02  -2.69e-08  1.00e-03    3.929467e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 134.246
+rel. change during last iteration : -2.68877e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.16448
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.35602
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.392947         +/- 0.1164       (29.63%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:20 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.2627695471e+02  -1.59e-01  6.00e-04    7.901814e-01   1.180891e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 126.277
+rel. change during last iteration : -1.59137e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.13514
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.28854
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.790181         +/- 0.2288       (28.95%)
+sg              = 1.18089          +/- 0.4048       (34.28%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.586  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:22 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.5625133215e+02  -2.16e-08  1.00e-03    4.134330e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 156.251
+rel. change during last iteration : -2.1573e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.2563
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.5783
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.413433         +/- 0.1256       (30.39%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:22 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.4770628621e+02  -2.90e-02  6.00e-04    8.192321e-01   1.158757e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 147.706
+rel. change during last iteration : -2.8979e-07
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.22768
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.50721
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.819232         +/- 0.2454       (29.95%)
+sg              = 1.15876          +/- 0.4127       (35.62%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.587  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:25 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 1.7999407011e+02  -1.74e-08  1.00e-03    4.339191e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 179.994
+rel. change during last iteration : -1.74483e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.34838
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.81812
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.433919         +/- 0.1348       (31.07%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:25 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.7084520086e+02  -7.42e-03  6.00e-04    8.490919e-01   1.140429e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 170.845
+rel. change during last iteration : -7.41559e-08
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32035
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.74332
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.849092         +/- 0.2621       (30.87%)
+sg              = 1.14043          +/- 0.4203       (36.86%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.588  1.000 
+
+
+*******************************************************************************
+Fri Oct 27 18:22:26 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt'using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: mean(x)
+	mean(x)=m
+fitted parameters initialized with current variable values
+
+   3 2.0547404626e+02  -1.42e-08  1.00e-03    4.544054e-01
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 205.474
+rel. change during last iteration : -1.42057e-13
+
+degrees of freedom    (FIT_NDF)                        : 99
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.44066
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2.0755
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.454405         +/- 0.1441       (31.7%)
+
+
+*******************************************************************************
+Fri Oct 27 18:22:26 2023
+
+
+FIT:    data read from 'NoisyLagrangian.txt' using 1:2
+        format = x:z
+        #datapoints = 100
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=A*exp(-x**2/2*sg**2)
+fitted parameters initialized with current variable values
+
+   3 1.9569443881e+02  -1.16e-01  6.00e-04    8.795730e-01   1.124990e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 195.694
+rel. change during last iteration : -1.15719e-06
+
+degrees of freedom    (FIT_NDF)                        : 98
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.41311
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.99688
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+A               = 0.879573         +/- 0.2789       (31.71%)
+sg              = 1.12499          +/- 0.4275       (38%)
+
+correlation matrix of the fit parameters:
+                A      sg     
+A               1.000 
+sg              0.589  1.000 

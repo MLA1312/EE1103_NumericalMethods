@@ -1,0 +1,46 @@
+ #Average and Standard Deviation of ping – EE23B038 – LALITH AKASH M.
+
+Aim:
+
+1. Use ping to generate a data file with 5000 records
+
+2. Use awk, with output redirection to extract the relevant numeric time value (8th column)
+
+3. Use awk to calculate the mean and standard deviation of ping
+
+Method: (The comment number describes the corresponding line of command)
+
+1. to generate a data file and redirect it to a file called ping.txt
+2. to print the last but 5 lines and redirect it to a temporary file
+3. to move the contents of the temporary file to ping.txt
+4. to print the first but 2 lines and redirect it to a temporary file
+5. to move the contents of the temporary file to ping.txt
+6. to print the 8th column of the file ping.txt and redirect it to a temporary file
+7. to move the contents of the temporary file to ping.txt
+8. to separate the word “time” and the timestamp using “=” as separator and redirect it to a temporary file
+9. to move the contents of the temporary file to ping.txt
+10. using the variables x and y to find the sum and sum of squares of elements respectively and to calculate mean and standard devation
+
+
+
+Commands:
+
+ping -i 0.002 google.com > ping.txt
+
+head -n -5 ping.txt > temp
+
+mv temp ping.txt
+
+tail -n +2 ping.txt > temp
+
+mv temp ping.txt
+
+awk '{print $8}' ping.txt > temp
+
+mv temp ping.txt
+
+awk -F '=' '{print $2}' ping.txt > temp
+
+mv temp ping.txt
+
+awk 'BEGIN{x=0;y=0}{x+=$1;y+=$1*$1} END{print x/NR, sqrt((y/NR) -(x/NR)^2) }' ping.txt 
